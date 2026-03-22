@@ -1,0 +1,12 @@
+.env
+output/*
+!output/.gitkeep
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
